@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rameshwar — Web Developer</title>
+  <meta name="description" content="Rameshwar's personal portfolio — Full Stack Web Developer specializing in React, Next.js, TypeScript and modern web technologies." />
+  <meta name="keywords" content="Rameshwar, Web Developer, Full Stack Developer, Portfolio, React, JavaScript, Node.js" />
+  <meta name="author" content="Rameshwar" />
+
+  <!-- Favicon (SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%238b5cf6'/><text x='50' y='68' font-size='55' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'>R</text></svg>" />
+
+  <!-- Open Graph Meta Tags (Social Sharing) -->
+  <meta property="og:title" content="Rameshwar — Full Stack Web Developer" />
+  <meta property="og:description" content="I build interactive web apps using JavaScript, React, Node.js and modern web technologies. Check out my portfolio!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rameshwar.dev/" />
+  <meta property="og:image" content="images/me.jpg" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rameshwar — Full Stack Web Developer" />
+  <meta name="twitter:description" content="I build interactive web apps using JavaScript, React, Node.js and modern web technologies." />
+  <meta name="twitter:image" content="images/me.jpg" />
+  <meta name="twitter:creator" content="@rameshwar_1805" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__content">
+      <div class="preloader__logo">
+        <span class="logo-bracket">&lt;</span>R<span class="logo-dot">.</span><span class="logo-bracket">/&gt;</span>
+      </div>
+      <div class="preloader__bar">
+        <div class="preloader__bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER / NAVIGATION ===================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <!-- Logo -->
+      <a href="#hero" class="nav__logo">
+        <span class="logo-bracket">&lt;</span>Rameshwar<span class="logo-dot">.</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Nav Links -->
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#hero" class="nav__link active">Home</a>
+          </li>
+          <li class="nav__item">
+            <a href="#experience" class="nav__link">Experience</a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link">Projects</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">About</a>
+          </li>
+          <li class="nav__item">
+            <a href="#skills" class="nav__link">Skills</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contact</a>
+          </li>
+        </ul>
+        <!-- Close button for mobile -->
+        <button class="nav__close" id="nav-close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Right side: Theme Toggle + Hamburger -->
+      <div class="nav__actions">
+        <!-- Search / Keyboard shortcut badge -->
+        <div class="nav__search" id="search-trigger">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span class="shortcut-badge">Ctrl + K</span>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon" id="theme-icon-dark"></i>
+          <i class="fa-solid fa-sun" id="theme-icon-light"></i>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__container container">
+      <div class="hero__content">
+        <!-- Animated badge -->
+        <div class="hero__badge reveal-up">
+          <span class="status-dot"></span>
+          Available for work
+        </div>
+
+        <!-- Hero image (mobile) -->
+        <div class="hero__image-mobile reveal-up">
+          <div class="hero__image-wrapper">
+            <div class="hero__image-glow"></div>
+            <img src="images/me.jpg" alt="Rameshwar profile" class="hero__photo" />
+          </div>
+        </div>
+
+        <!-- Main heading -->
+        <h1 class="hero__title reveal-up">
+          Hi, I'm <span class="gradient-text">Rameshwar</span> —<br />
+          A Full Stack<br />
+          <span class="typing-wrapper">
+            <span id="typed-text" class="typed-text"></span>
+            <span class="cursor-blink">|</span>
+          </span>
+        </h1>
+
+        <!-- Subheading -->
+        <p class="hero__description reveal-up">
+          I build interactive web apps using <strong>JavaScript</strong>, <strong>React</strong>, <strong>Node.js</strong>, 
+          <strong>Express.js</strong> and <strong>Supabase</strong>. With a focus on <span class="highlight">UI</span> design. 
+          Enthusiastic about <span class="highlight">Bootstrap</span>, driven by a keen eye for design.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero__buttons reveal-up">
+          <a href="#contact" class="btn btn--primary">
+            <i class="fa-solid fa-paper-plane"></i>
+            Get in touch
+          </a>
+          <a href="#" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+            <i class="fa-regular fa-file-lines"></i>
+            Resume / CV
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero image (desktop) -->
+      <div class="hero__image reveal-right">
+        <div class="hero__image-wrapper">
+          <div class="hero__image-glow"></div>
+          <img src="images/me.jpg" alt="Rameshwar profile" class="hero__photo" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-indicator__mouse">
+        <div class="scroll-indicator__wheel"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE SECTION ===================== -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <!-- Section header -->
+      <div class="section__header reveal-up">
+        <span class="section__tag">Featured</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+
+      <!-- Experience timeline -->
+      <div class="experience__timeline">
+        <!-- Experience 1 -->
+        <div class="experience__card reveal-up">
+          <div class="experience__card-header">
+            <div class="experience__company-logo">
+              <span>🌐</span>
+            </div>
+            <div class="experience__info">
+              <h3 class="experience__company">Web Developer – Freelance</h3>
+            </div>
+          </div>
+          
+          <div class="experience__tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">UI/UX</span>
+          </div>
+          <ul class="experience__details">
+            <li>Designed and developed a fully responsive Agency Portfolio Website using HTML, CSS, and JavaScript.</li>
+            <li>Implemented modern UI/UX design with smooth animations and interactive components.</li>
+            <li>Created reusable components and optimized performance for fast loading.</li>
+            <li>Ensured cross-browser compatibility and mobile responsiveness.</li>
+            <li>Integrated contact forms with JavaScript validation.</li>
+          </ul>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience__card reveal-up">
+          <div class="experience__card-header">
+            <div class="experience__company-logo">
+              <span>💼</span>
+            </div>
+            <div class="experience__info">
+              <h3 class="experience__company">Business Website Developer</h3>
+              <span class="experience__badge working">Working</span>
+            </div>
+          </div>
+          
+          <div class="experience__tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SEO</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+          <ul class="experience__details">
+            <li>Built a professional Business Website for a client to showcase services and generate leads.</li>
+            <li>Designed structured service pages, contact forms, and call-to-action sections.</li>
+            <li>Implemented responsive navigation and mobile-first layout.</li>
+            <li>Applied SEO-friendly semantic HTML structure.</li>
+            <li>Deployed the website on hosting platform and ensured smooth performance.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <!-- Section header -->
+      <div class="section__header reveal-up">
+        <span class="section__tag">Featured</span>
+        <h2 class="section__title">Projects</h2>
+      </div>
+
+      <!-- Projects grid -->
+      <div class="projects__grid">
+        <!-- Project 1: Agency Website -->
+        <div class="project__card reveal-up" data-category="frontend">
+          <div class="project__card-image">
+            <div class="project__card-overlay">
+              <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="project__placeholder">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+          </div>
+          <div class="project__card-content">
+            <div class="project__card-header">
+              <h3 class="project__title">Agency Website</h3>
+              <div class="project__status operational">
+                <span class="status-dot-small"></span>
+                All Systems Operational
+              </div>
+            </div>
+            <p class="project__description">
+              Designed and developed a modern agency portfolio website with responsive layout, smooth scrolling, animations, and interactive UI components.
+            </p>
+            <div class="project__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project__actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank">
+                <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Business Website -->
+        <div class="project__card reveal-up" data-category="frontend">
+          <div class="project__card-image">
+            <div class="project__card-overlay">
+              <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="project__placeholder">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+          </div>
+          <div class="project__card-content">
+            <div class="project__card-header">
+              <h3 class="project__title">Business Website</h3>
+              <div class="project__status operational">
+                <span class="status-dot-small"></span>
+                All Systems Operational
+              </div>
+            </div>
+            <p class="project__description">
+              Developed a professional business website to showcase company services with structured service pages, strong call-to-action sections, and SEO optimization.
+            </p>
+            <div class="project__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">SEO</span>
+            </div>
+            <div class="project__actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank">
+                <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: PDF Converter -->
+        <div class="project__card reveal-up" data-category="fullstack">
+          <div class="project__card-image">
+            <div class="project__card-overlay">
+              <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="project__placeholder">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+          </div>
+          <div class="project__card-content">
+            <div class="project__card-header">
+              <h3 class="project__title">PDF Converter Web App</h3>
+              <div class="project__status operational">
+                <span class="status-dot-small"></span>
+                All Systems Operational
+              </div>
+            </div>
+            <p class="project__description">
+              Built a web application to convert PDF to Word and vice versa with drag-and-drop file upload, real-time validation, and a simple user-friendly interface.
+            </p>
+            <div class="project__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">API Integration</span>
+            </div>
+            <div class="project__actions">
+              <a href="#" class="btn btn--small btn--primary" target="_blank">
+                <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--small btn--ghost" target="_blank">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header reveal-up">
+        
+        <h2 class="section__title">About Me</h2>
+      </div>
+
+      <div class="about__grid">
+        <!-- About image -->
+        <div class="about__image reveal-left">
+          <div class="about__image-wrapper">
+            <div class="about__image-glow"></div>
+            <img src="images/me.jpg" alt="Rameshwar" class="about__photo" />
+          </div>
+        </div>
+
+        <!-- About content -->
+        <div class="about__content reveal-right">
+          <h3 class="about__name">Rameshwar Swami</h3>
+          <p class="about__text">
+            I am a passionate <strong>Web Developer</strong> who loves building responsive and interactive websites. 
+            I focus on clean design, smooth user experience, and efficient code.
+          </p>
+          <p class="about__text">
+            I have developed agency and business websites along with web applications like a 
+            PDF Converter tool. I am always learning and improving my skills to build 
+            modern and scalable digital solutions.
+          </p>
+
+          <!-- Stats -->
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-number" data-count="1">0</span><span class="about__stat-plus">+</span>
+              <span class="about__stat-label">Years Experience</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number" data-count="3">0</span><span class="about__stat-plus">+</span>
+              <span class="about__stat-label">Projects Completed</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number" data-count="2">0</span><span class="about__stat-plus">+</span>
+              <span class="about__stat-label">Clients Served</span>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="about__socials">
+            <a href="https://github.com/Rameshwar-18" class="social-link" target="_blank" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/rameshwar-swami-8469672b1/" class="social-link" target="_blank" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://x.com/rameshwar_1805" class="social-link" target="_blank" aria-label="Twitter/X">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="mailto:rameshwarswami2404@gmail.com" class="social-link" target="_blank" aria-label="Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <h2 class="section__title">Skills</h2>
+      </div>
+
+      <div class="skills__cloud reveal-up" id="skills-cloud">
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-react" style="color:#61DAFB"></i></span> React</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-n" style="color:#ffffff"></i></span> Next.js</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-js" style="color:#3178C6"></i></span> TypeScript</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-node-js" style="color:#339933"></i></span> Node.js</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-leaf" style="color:#47A248"></i></span> MongoDB</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-js" style="color:#F7DF1E"></i></span> JavaScript</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-plug" style="color:#FF6C37"></i></span> REST API</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-bolt" style="color:#3ECF8E"></i></span> Supabase</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-triangle-exclamation" style="color:#ffffff; transform:rotate(180deg)"></i></span> Vercel</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-react" style="color:#61DAFB"></i></span> React Native</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-c" style="color:#00599C"></i></span> C++</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-dharmachakra" style="color:#326CE5"></i></span> Kubernetes</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-database" style="color:#4479A1"></i></span> MySQL</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-python" style="color:#3776AB"></i></span> Python</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-docker" style="color:#2496ED"></i></span> Docker</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-circle-nodes" style="color:#E10098"></i></span> GraphQL</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-css3-alt" style="color:#06B6D4"></i></span> Tailwind CSS</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-server" style="color:#DC382D"></i></span> Redis</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-aws" style="color:#FF9900"></i></span> AWS</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-node-js" style="color:#339933"></i></span> Express.js</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-git-alt" style="color:#F05032"></i></span> Git</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-figma" style="color:#F24E1E"></i></span> Figma</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-github" style="color:#ffffff"></i></span> GitHub</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-gitlab" style="color:#FC6D26"></i></span> GitLab</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-database" style="color:#4169E1"></i></span> PostgreSQL</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-solid fa-paper-plane" style="color:#FF6C37"></i></span> Postman</span>
+        <span class="skill-chip" draggable="true"><span class="skill-chip__icon"><i class="fa-brands fa-bootstrap" style="color:#7952B3"></i></span> Bootstrap</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header reveal-up">
+        <span class="section__tag">Hey, you scrolled this far</span>
+        <h2 class="section__title">Let's Talk</h2>
+      </div>
+
+      <div class="contact__grid">
+        <!-- Contact Info -->
+        <div class="contact__info reveal-left">
+          <div class="contact__info-card">
+            <div class="contact__info-icon">
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>rameshwarswami2404@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact__info-card">
+            <div class="contact__info-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h4>Location</h4>
+              <p>India</p>
+            </div>
+          </div>
+          <div class="contact__info-card">
+            <div class="contact__info-icon">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <div>
+              <h4>Availability</h4>
+              <p>Open to freelance & full-time</p>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn--primary btn--full" target="_blank">
+            <i class="fa-regular fa-calendar"></i> Book a Free Call
+          </a>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact__form-wrapper reveal-right">
+          <form class="contact__form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <!-- Web3Forms Access Key — Get yours free at https://web3forms.com -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+            <input type="hidden" name="subject" content="New Portfolio Contact Message" />
+            <input type="hidden" name="from_name" content="Portfolio Contact Form" />
+            <!-- Honeypot anti-spam -->
+            <input type="checkbox" name="botcheck" class="hidden" style="display:none" />
+
+            <div class="form__group">
+              <label for="name" class="form__label">Name</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="Your name" required />
+              <span class="form__error" id="name-error"></span>
+            </div>
+            <div class="form__group">
+              <label for="email" class="form__label">Email</label>
+              <input type="email" id="email" name="email" class="form__input" placeholder="your@email.com" required />
+              <span class="form__error" id="email-error"></span>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Message</label>
+              <textarea id="message" name="message" class="form__input form__textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+              <span class="form__error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span id="submit-text">Send Message</span>
+            </button>
+            <!-- Success message -->
+            <div class="form__success" id="form-success">
+              <i class="fa-solid fa-circle-check"></i>
+              <p>Message sent successfully! I'll get back to you soon.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <!-- Footer logo -->
+        <a href="#hero" class="footer__logo">
+          <span class="logo-bracket">&lt;</span>Rameshwar<span class="logo-dot">.</span><span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <!-- Footer socials -->
+        <div class="footer__socials">
+          <a href="https://github.com/Rameshwar-18" class="social-link" target="_blank" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/rameshwar-swami-8469672b1/" class="social-link" target="_blank" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://x.com/rameshwar_1805" class="social-link" target="_blank" aria-label="Twitter/X">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="mailto:rameshwarswami2404@gmail.com" class="social-link" target="_blank" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
+          </a>
+        </div>
+
+        <!-- Footer text -->
+        <p class="footer__text">
+          Design & Developed by <strong>Rameshwar</strong><br />
+          &copy; 2026. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SEARCH / QUICK NAV MODAL ===================== -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-modal__backdrop" id="search-modal-backdrop"></div>
+    <div class="search-modal__content">
+      <div class="search-modal__header">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" class="search-modal__input" id="search-input" placeholder="Quick navigation..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-modal__results" id="search-results">
+        <a href="#hero" class="search-modal__item" data-label="Home">
+          <i class="fa-solid fa-house"></i> <span>Home</span>
+        </a>
+        <a href="#experience" class="search-modal__item" data-label="Experience">
+          <i class="fa-solid fa-briefcase"></i> <span>Experience</span>
+        </a>
+        <a href="#projects" class="search-modal__item" data-label="Projects">
+          <i class="fa-solid fa-code"></i> <span>Projects</span>
+        </a>
+        <a href="#about" class="search-modal__item" data-label="About Me">
+          <i class="fa-solid fa-user"></i> <span>About Me</span>
+        </a>
+        <a href="#skills" class="search-modal__item" data-label="Skills">
+          <i class="fa-solid fa-layer-group"></i> <span>Skills</span>
+        </a>
+        <a href="#contact" class="search-modal__item" data-label="Contact">
+          <i class="fa-solid fa-envelope"></i> <span>Contact</span>
+        </a>
+        <a href="https://github.com/Rameshwar-18" class="search-modal__item" data-label="GitHub" target="_blank">
+          <i class="fa-brands fa-github"></i> <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/rameshwar-swami-8469672b1/" class="search-modal__item" data-label="LinkedIn" target="_blank">
+          <i class="fa-brands fa-linkedin"></i> <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
